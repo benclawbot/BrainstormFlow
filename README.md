@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brainstormflow-banner.svg" alt="BrainstormFlow" width="100%" />
+  <img src="assets/project-house-creative-hero.webp" alt="BrainstormFlow" width="100%" />
 </p>
 
 # BrainstormFlow
